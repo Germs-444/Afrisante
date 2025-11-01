@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1088453700843",
+    "project_id": "afrisante-99s",
+    "storage_bucket": "afrisante-99s.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1088453700843:android:ba69e32d2ca4483bd722ae",
+        "android_client_info": {
+          "package_name": "com.example.afrisante"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1088453700843-c1cupogje5e30gshjjn3ouh19dagcrq0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.afrisante",
+            "certificate_hash": "f31bde710addd0d6e96d743bc03188191ae5b1a9"
+          }
+        },
+        {
+          "client_id": "1088453700843-0sc5hcedrqn9sb8hgn39990arg12a0ld.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLX-PC2eUPZEFQFZPVWrTeVG5C0YLD28U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1088453700843-0sc5hcedrqn9sb8hgn39990arg12a0ld.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

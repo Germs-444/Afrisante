@@ -1,0 +1,6 @@
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-path name="external_files" path="." />
+    <cache-path name="shared_images" path="images/" />
+    <external-files-path name="my_images" path="Pictures/" />
+    <cache-path name="image_picker_cache" path="." />
+</paths>
